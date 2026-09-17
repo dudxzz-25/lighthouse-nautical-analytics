@@ -1,0 +1,20 @@
+# Raw challenge data is intentionally not versioned
+data/raw/*.csv
+data/raw/*.zip
+!data/raw/.gitkeep
+
+# Environment / credentials
+.env
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
