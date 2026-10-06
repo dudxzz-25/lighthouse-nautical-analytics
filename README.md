@@ -1,5 +1,7 @@
 # LH Nautical - Data Analytics Challenge
 
+[![CI](https://github.com/dudxzz-25/lighthouse-nautical-analytics/actions/workflows/ci.yml/badge.svg)](https://github.com/dudxzz-25/lighthouse-nautical-analytics/actions/workflows/ci.yml)
+
 Projeto de portfólio baseado em um desafio técnico de dados, reorganizado para apresentar uma solução end-to-end com **Python, SQL, PostgreSQL, análise exploratória, previsão de demanda, recomendação e dashboard**.
 
 > Este repositório representa uma solução de desafio técnico e **não** uma experiência profissional na empresa responsável pelo processo seletivo.
