@@ -208,3 +208,10 @@ Os materiais finais estão em `reports/`:
 ## Contexto de portfólio
 
 Este repositório é uma versão reorganizada da solução desenvolvida para o **Desafio Lighthouse / LH Nautical**. O objetivo é demonstrar raciocínio analítico, SQL, Python, modelagem de dados, previsão, recomendação e comunicação de resultados.
+
+
+---
+
+Desenvolvido por **Eduardo de Toledo Dias**.
+
+[Portfólio](https://dudxzz-25.github.io/portfolio-web/) · [GitHub](https://github.com/dudxzz-25) · [LinkedIn](https://www.linkedin.com/in/eduardo-de-toledo-dias-880b9834b/)
