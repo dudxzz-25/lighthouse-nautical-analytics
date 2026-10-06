@@ -1,5 +1,13 @@
 # LH Nautical - Data Analytics Challenge
 
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-Analytics-3776AB?logo=python&logoColor=white">
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql&logoColor=white">
+  <img alt="Machine Learning" src="https://img.shields.io/badge/ML-Forecast%20%26%20Recommendation-F7931E">
+  <a href="https://github.com/dudxzz-25/lighthouse-nautical-analytics/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/dudxzz-25/lighthouse-nautical-analytics/actions/workflows/ci.yml/badge.svg"></a>
+</p>
+
+
 [![CI](https://github.com/dudxzz-25/lighthouse-nautical-analytics/actions/workflows/ci.yml/badge.svg)](https://github.com/dudxzz-25/lighthouse-nautical-analytics/actions/workflows/ci.yml)
 
 Projeto de portfólio baseado em um desafio técnico de dados, reorganizado para apresentar uma solução end-to-end com **Python, SQL, PostgreSQL, análise exploratória, previsão de demanda, recomendação e dashboard**.
