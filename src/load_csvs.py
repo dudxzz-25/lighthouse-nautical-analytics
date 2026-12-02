@@ -41,6 +41,10 @@ def load_csvs(csv_directory: str) -> None:
     if not csv_files:
         raise ValueError("Nenhum arquivo CSV foi encontrado no diretório.")
 
+    table_names = [get_table_name(filename) for filename in csv_files]
+    if any(not name for name in table_names) or len(set(table_names)) != len(table_names):
+        raise ValueError("Nomes de tabelas inválidos ou duplicados após normalização.")
+
     with psycopg2.connect(**db_config()) as connection:
         with connection.cursor() as cursor:
             for filename in csv_files:
