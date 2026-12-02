@@ -223,3 +223,7 @@ Este repositório é uma versão reorganizada da solução desenvolvida para o *
 Desenvolvido por **Eduardo de Toledo Dias**.
 
 [Portfólio](https://dudxzz-25.github.io/portfolio-web/) · [GitHub](https://github.com/dudxzz-25) · [LinkedIn](https://www.linkedin.com/in/eduardo-de-toledo-dias-880b9834b/)
+
+## Segurança, qualidade e limitações operacionais
+
+As credenciais PostgreSQL são fornecidas por variáveis de ambiente; use uma conta de menor privilégio e nunca versione senhas ou CSVs privados. A carga rejeita nomes de tabelas vazios ou duplicados após normalização. Relatórios e outputs precisam de revisão de privacidade antes de divulgação; o repositório não inclui os CSVs brutos, portanto a reprodução integral exige uma fonte de dados autorizada.
