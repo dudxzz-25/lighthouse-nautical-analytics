@@ -1,3 +1,46 @@
+# Lighthouse Nautical Analytics — Data Analytics Case Study
+
+[![CI](https://github.com/dudxzz-25/lighthouse-nautical-analytics/actions/workflows/ci.yml/badge.svg)](https://github.com/dudxzz-25/lighthouse-nautical-analytics/actions/workflows/ci.yml)
+
+An end-to-end technical challenge covering retail data exploration, PostgreSQL ingestion, customer analysis, demand forecasting, product recommendations and dashboard reporting.
+
+![Dashboard overview](assets/dashboard_overview.png)
+
+**Business use case:** identify customer loyalty patterns, evaluate physical-store sales by weekday, estimate demand and discover related products.
+
+## Deliverables
+
+- SQL exploratory analysis and relational database schema.
+- Python scripts for schema generation, CSV ingestion, moving-average forecasting and item-to-item cosine similarity.
+- Aggregated analytical outputs and dashboard/report files.
+
+**Stack:** Python, Pandas, PostgreSQL, SQL, scikit-learn.
+
+## Reproduce with authorized source data
+
+```bash
+pip install -r requirements.txt
+python src/generate_schema.py data/raw sql/02_schema.sql
+```
+
+Configure PostgreSQL using environment variables (see `.env.example`) and create the appropriate schema before running:
+
+```bash
+python src/load_csvs.py data/raw
+python src/forecast.py data/raw
+python src/recommender.py data/raw
+```
+
+The raw source files are intentionally not included. Review [data instructions](data/README.md) before running. Published reports and aggregated outputs can be inspected without reproducing the entire pipeline.
+
+**Scope:** portfolio technical challenge, not employment or client work for the organization behind it. Some report labels remain in Portuguese.
+
+[Leia a documentação em português](#português-brasil)
+
+---
+
+## Português (Brasil)
+
 # LH Nautical - Data Analytics Challenge
 
 <p align="center">
