@@ -12,6 +12,8 @@ def recommend(
     reference_product: str = "Motor de Popa 1949",
     top_n: int = 5,
 ) -> pd.DataFrame:
+    if not isinstance(top_n, int) or top_n < 1:
+        raise ValueError("top_n deve ser inteiro positivo.")
     products = pd.read_csv(data_dir / "products.csv")
     variants = pd.read_csv(data_dir / "product_variants.csv")
     orders = pd.read_csv(data_dir / "orders.csv")
@@ -41,9 +43,10 @@ def recommend(
         cosine_similarity(matrix.T), index=matrix.columns, columns=matrix.columns
     )
 
-    reference_id = products.loc[
-        products["name"].str.strip() == reference_product, "id"
-    ].iloc[0]
+    candidates = products.loc[products["name"].str.strip() == reference_product, "id"]
+    if len(candidates) != 1 or candidates.iloc[0] not in similarities.columns:
+        raise ValueError("Produto de referência ausente, ambíguo ou sem compras registradas.")
+    reference_id = candidates.iloc[0]
 
     ranking = (
         similarities[reference_id]
